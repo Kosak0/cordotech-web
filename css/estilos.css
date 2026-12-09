@@ -1,0 +1,76 @@
+* {
+    margin: 5px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: monospace;
+    background-color: black;
+    color: azure;
+    line-height: normal;
+    font-size: medium;
+}
+
+main {
+    font-size: 1rem;
+}
+
+#cabecera-principal {
+    padding: 5px;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+nav a {
+    text-decoration: underline;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    padding: 5px;
+    margin: 5px;
+    color: aqua;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:link,
+a:visited {
+    color: azure;
+}
+
+ul,
+ol {
+    padding: 5px;
+    margin-left: 40px;
+    font-size: 0.9rem;
+}
+
+figcaption {
+    font-size: 0.8rem;
+    font-style: italic;
+}
+
+.tabla-horario {
+    border-color: azure;
+}
+
+td {
+    padding: 5px;
+}
+
+th {
+    padding: 5px;
+}
+
+#footer-inicio {
+    text-align: center;
+    font-weight: bold;
+}

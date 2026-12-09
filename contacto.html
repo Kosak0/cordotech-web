@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto · Portal Tech Aria</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <header id="cabecera-principal">
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="talleres.html">Talleres</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+    <main>
+        <br><br>
+        <section id="video-clase">
+            <video src="video/video-aula.mp4" poster="img/poster-video.png" width="600" muted autoplay loop></video>
+        </section>
+        <br><br>
+        <form action="/enviar" method="post" class="formulario-contacto">
+            <fieldset>
+                <legend>Datos personales</legend>
+                <table class="tabla-datos-personales">
+                    <tr>
+                        <td>
+                            <label for="nombre">Nombre y apellidos: </label>
+                        </td>
+                        <td>
+                            <input type="text" name="nombre" id="nombre" placeholder="Fulanito Martínez" required>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="email">Correo Electrónico: </label>
+                        </td>
+                        <td>
+                            <input type="email" name="email" id="email" placeholder="fulanito@gmail.com" required>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="fecha-incorporacion">Fecha de incorporación: </label>
+                        </td>
+                        <td>
+                            <input type="date" name="fecha-incorporacion" id="fecha-incorporacion" required>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="edad">Edad: </label> 
+                        </td>
+                        <td>
+                            <input type="number" name="edad" id="edad" min="18" max="99" placeholder="18" required>
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+            <fieldset>
+                <legend>Selección de taller</legend>
+                <table class="tabla-seleccion-taller">
+                    <tr>
+                        <td>
+                            <label for="modalidad">Modalidad: </label>
+                        </td>
+                        <td>
+                            <input type="radio" name="modalidad" id="modalidad" required> Presencial <br>
+                            <input type="radio" name="modalidad" id="modalidad" required> Semipresencial <br>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="taller">Selección de taller: </label>
+                        </td>
+                        <td>
+                            <select name="taller" id="taller" required>
+                                <option value="optimizacion-prompts">Optimización de prompts</option>
+                                <option value="programando-con-ia">Programando con IA</option>
+                                <option value="frameworks-javascript">Frameworks de Javascript</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="comentarios">Comentarios: </label>
+                        </td>
+                        <td>
+                            <textarea name="comentarios" id="comentarios" placeholder="Escribe aquí tus comentarios"></textarea>
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+            <br>
+            <input type="checkbox" name="checkbox-normas" id="checkbox-normas" required>
+            <label for="checkbox-normas">Confirmo que he leído y acepto los términos y condiciones de esta inscripción.</label>
+            <br><br>
+            <button type="submit">Enviar</button>
+            <button type="reset">Borrar</button>
+        </form>
+    </main>
+    <br>
+    <footer id="footer-inicio">&copy; Portal Tech Aria · 2026</footer>
+</body>
+
+</html>
